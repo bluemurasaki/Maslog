@@ -1,4 +1,4 @@
-const CACHE_NAME = "mas-log-v7";
+const CACHE_NAME = "mas-log-v8";
 
 const ASSETS = [
   "./",
